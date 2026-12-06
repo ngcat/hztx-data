@@ -1,5 +1,22 @@
 [
   {
+    "ID": 58,
+    "timestamp": "2026-12-06T03:03:18.956Z",
+    "hero": 119,
+    "isAwakened": 1,
+    "isReincarnated": 1,
+    "shareCode": "Og5dfhp5LvphCWOP3oW7QPXJq97dsTE-77YWc",
+    "weapon": "222_4",
+    "mount": "223_4",
+    "book": "224_4",
+    "treasure": "225_4",
+    "token": "226_4",
+    "hunyu": "218_4",
+    "god": 77,
+    "p": "34_4",
+    "provider": "黃小蕾"
+  },
+  {
     "ID": 57,
     "timestamp": "2026-11-18T15:17:01.530Z",
     "hero": 91,
