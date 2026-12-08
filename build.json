@@ -1,5 +1,22 @@
 [
   {
+    "ID": 59,
+    "timestamp": "2026-12-08T07:19:52.423Z",
+    "hero": 119,
+    "isAwakened": 1,
+    "isReincarnated": 1,
+    "shareCode": "J4EGo00axGzeyno8F2RUQjupvlilA1s-77YWc",
+    "weapon": "172_4",
+    "mount": "157_4",
+    "book": "235_4",
+    "treasure": "18_4",
+    "token": "71_4",
+    "hunyu": "34_3",
+    "god": 69,
+    "p": "180_4",
+    "provider": "聖郭嘉"
+  },
+  {
     "ID": 58,
     "timestamp": "2026-12-06T03:03:18.956Z",
     "hero": 119,
